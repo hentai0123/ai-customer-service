@@ -3,3 +3,27 @@ __pycache__/
 *.pyc
 .env
 .idea
+# 旧版本和练习文件
+1224.py
+1225.PY
+1226.py
+1229.py
+ASDASDA.py
+jiubanben.py
+new.py
+
+templates/abc.html
+templates/caise.html
+templates/new.html
+
+static/css/1229new.css
+static/css/2077.css
+static/css/abc.css
+static/css/caise.css
+static/css/kejifeng.css
+static/css/new.css
+
+static/js/1226.js
+static/js/app.js
+static/js/caise.js
+static/js/new.js
